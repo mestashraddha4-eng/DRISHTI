@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRISHTI | Secure AIOps</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="auth" class="auth-wrap">
+  <div class="auth-card"><div class="brand">DRISHTI<span> / AIOps</span></div>
+    <h1>Welcome back</h1><p class="muted">Secure observability for your infrastructure.</p>
+    <label>Username<input id="username" autocomplete="username" placeholder="Choose a username"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="At least 8 characters"></label>
+    <div class="row"><button id="loginBtn">Log in</button><button class="secondary" id="registerBtn">Create account</button></div>
+    <p id="authMsg" class="message"></p>
+  </div>
+</div>
+<div id="app" class="shell hidden">
+  <aside class="sidebar"><div class="brand">DRISHTI<span> / AIOps</span></div>
+    <div class="nav">
+      <button data-page="dashboard" class="active">▦ Dashboard</button>
+      <button data-page="servers">▣ Servers</button><button data-page="monitoring">◷ Monitoring</button>
+      <button data-page="alerts">⚑ Alerts</button><button data-page="insights">✧ AI Insights</button>
+      <button data-page="privacy">⬡ Privacy & Security</button><button data-page="reports">▤ Reports</button>
+    </div><button id="logoutBtn" class="logout">Log out</button>
+  </aside>
+  <main class="main"><header><div><div class="eyebrow">SECURE INFRASTRUCTURE INTELLIGENCE</div><h1 id="pageTitle">Dashboard</h1></div><div class="user-pill" id="userPill">Signed in</div></header>
+    <section id="content"></section>
+    
+
+</section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
