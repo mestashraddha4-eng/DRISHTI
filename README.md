@@ -12,7 +12,7 @@ set SECRET_KEY=replace-with-a-long-random-secret
 uvicorn backend:app --reload
 ```
 
-Open http://127.0.0.1:8000, create an account, then log in.
+Open http://127.0.0.1:8000, create an account, then log in..
 
 ## Add and monitor a server
 
